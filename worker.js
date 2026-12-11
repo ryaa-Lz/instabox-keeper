@@ -68,7 +68,7 @@ function accounts(env) {
     }
   };
   add(env.INSTABOX_API_KEY);
-  for (let i = 2; i <= 10; i++) add(env[`INSTABOX_API_KEY_${i}`]);
+  for (let i = 2; i <= 20; i++) add(env[`INSTABOX_API_KEY_${i}`]);
   // Account numbers are the order shown by /accounts. A per-account filter is
   // INSTABOX_MACHINE_<that number>; otherwise INSTABOX_MACHINE applies to all.
   return out.map((a, i) => {
